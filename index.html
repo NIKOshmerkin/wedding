@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Niko &amp; [Partner] are getting married</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Assistant:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #eef1ec;
+      --ink: #1f2d26;
+      --soft: #55645c;
+      --accent: #6b2d4f;
+      --line: #c9d1c8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Assistant", system-ui, sans-serif;
+      font-size: 1.1rem;
+      line-height: 1.65;
+      text-align: center;
+    }
+    main { max-width: 34rem; margin: 0 auto; padding: 0 1.5rem; }
+    section { padding: 3.5rem 0; border-bottom: 1px solid var(--line); }
+    section:last-of-type { border-bottom: 0; }
+
+    .hero { min-height: 92vh; display: flex; flex-direction: column; justify-content: center; border-bottom: 1px solid var(--line); }
+    .hero p { margin: 0; color: var(--soft); }
+    h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(3.2rem, 15vw, 5.5rem);
+      line-height: 1;
+      margin: 1.2rem 0;
+      color: var(--accent);
+    }
+    h1 span { display: block; font-size: 0.45em; font-style: italic; margin: 0.25em 0; color: var(--soft); }
+    h2 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 600;
+      font-size: 2rem;
+      margin: 0 0 1rem;
+    }
+    .date { font-size: 1.4rem; font-weight: 600; color: var(--ink); }
+
+    .schedule { list-style: none; padding: 0; margin: 0; }
+    .schedule li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.7rem 0; border-bottom: 1px dotted var(--line); }
+    .schedule li:last-child { border-bottom: 0; }
+    .schedule b { font-weight: 600; }
+
+    .btn {
+      display: inline-block;
+      margin: 0.4rem;
+      padding: 0.85rem 1.8rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn.primary { background: var(--accent); color: #fff; }
+    .btn:hover, .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+    footer { padding: 2rem 0 3rem; color: var(--soft); font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p>We’re getting married</p>
+      <h1>[Name]<span>and</span>[Partner]</h1>
+      <p class="date">[Day], [Month] [DD], 2027</p>
+      <p>[Venue name], [City]</p>
+    </header>
+
+    <section>
+      <h2>Join us</h2>
+      <p>We’d love to celebrate this day with you. Here’s everything you need to know.</p>
+    </section>
+
+    <section>
+      <h2>The day</h2>
+      <ul class="schedule">
+        <li><b>[17:30]</b><span>Guests arrive</span></li>
+        <li><b>[18:00]</b><span>Ceremony</span></li>
+        <li><b>[19:00]</b><span>Dinner and party</span></li>
+        <li><b>[00:00]</b><span>End of the evening</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Where</h2>
+      <p>[Venue name]<br>[Street address], [City]</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=[VENUE+NAME+CITY]">Open in Google Maps</a>
+      <a class="btn" href="https://waze.com/ul?q=[VENUE+NAME+CITY]&amp;navigate=yes">Open in Waze</a>
+    </section>
+
+    <section>
+      <h2>RSVP</h2>
+      <p>Please let us know by [DD Month 2027] if you’re coming.</p>
+      <a class="btn primary" href="[PASTE-YOUR-GOOGLE-FORM-LINK-HERE]">Reply now</a>
+    </section>
+
+    <footer>
+      <p>Questions? Call or message [Name] at [phone number].</p>
+    </footer>
+  </main>
+</body>
+</html>
